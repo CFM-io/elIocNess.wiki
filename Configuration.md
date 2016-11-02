@@ -47,4 +47,28 @@ If you want to add a "constant" to your object :
     elIocNess.addConstant( 'myConstant', 96 );    
     
     
-.
+### new elIocNess()
+Create an IOC Object    
+    
+### void setExclusionRegex( required string )
+Set the exclusion regex   
+Default : (Abstract[a-zA-Z]+|App|Null|Engine|Application)\.cfc$
+    
+### void setSingletonRegex( required string )
+Set the singleton determination regex   
+Default : (Config|Render|Router|Queue|Ctrl|Controller|DAO|Gw|Gateway|Service|Srv|Factory|Helper|Singleton)$
+     
+### void addDirectories( required array )
+Add directories where to look for CFCs
+    
+### void addAlias( required string, required string )
+Add an alias (or shortcut) for your CFC, the 2nd argument must be the full classname of your CFC
+    
+### void addToCache( required component, optional alias )
+Add a already loaded object to the IOC cache system. An alias could be added optionnaly.
+    
+### void addConstant( required string, required any )
+Add a constant to the system. By example, you could pass a datasource reference for your DAO or an environnement parameter.
+    
+. 
+
