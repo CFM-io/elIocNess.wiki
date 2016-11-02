@@ -43,7 +43,9 @@ When you have "finish" your model, you can load the IOC system and play with it.
     dao = myBeanInstance.getDao();
     
     
-elIocNess look **first at property type**, if type is not set it will look for a match with the property name.    
+elIocNess look **first at property type**, if type is not set it will look for a match with the property name.
+Using short name of your class as the property name is not required, but is a "recommended" practice.    
+       
 
 ### Constant example
 
