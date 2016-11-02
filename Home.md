@@ -1,15 +1,20 @@
 Welcome to the **elIocNess** wiki!    
 elIocNess is an IOC system for CFML Applications (Coldfusion, Railo)
+    
 
 ***
 
-.    
-
-### Configuration
-For configuration see [[Configuration]] section    
+ 
     
 ### Installation
 For installation see [[Install]] section    
+    
+### Configuration
+For configuration see [[Configuration]] section    
+    
+### Usage
+For usage and example, see [[Usage]] section (No kidding!)    
+
 
 ### Issues, ideas and wishes
 Let me know if you have some trouble or feedbacks with elIocNess.   
