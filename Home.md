@@ -12,7 +12,7 @@ For configuration see [[Configuration]] section
 For installation see [[Install]] section    
 
 ### Issues, ideas and wishes
-Let me know if you have some trouble or feedbacks with cfFramework.   
+Let me know if you have some trouble or feedbacks with elIocNess.   
 You can use the "issue" part of github or contact me by email (j@cfm.io).   
    
 If you have ideas or wishes features for next version, do not hesitate to ask me.   
